@@ -1145,6 +1145,12 @@
       "title": "iOS Platform",
       "author": "Pocket guide · 69 pages",
       "file": "books/iOS_Platform.pdf"
+    },
+    {
+      "id": "swift-for-ios",
+      "title": "Swift for iOS",
+      "author": "Pocket guide · 53 pages",
+      "file": "books/Swift_for_iOS.pdf"
     }
   ]
 }
