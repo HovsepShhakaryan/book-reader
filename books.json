@@ -1133,6 +1133,12 @@
       "title": "Understanding Linear Algebra",
       "author": "David Austin · 517 pages",
       "file": "books/Understanding-Linear-Algebra.pdf"
+    },
+    {
+      "id": "ios-fundamentals",
+      "title": "iOS Fundamentals",
+      "author": "Pocket guide · 42 pages",
+      "file": "books/iOS_Fundamentals.pdf"
     }
   ]
 }
