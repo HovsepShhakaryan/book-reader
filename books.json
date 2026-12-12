@@ -1139,6 +1139,12 @@
       "title": "iOS Fundamentals",
       "author": "Pocket guide · 42 pages",
       "file": "books/iOS_Fundamentals.pdf"
+    },
+    {
+      "id": "ios-platform",
+      "title": "iOS Platform",
+      "author": "Pocket guide · 69 pages",
+      "file": "books/iOS_Platform.pdf"
     }
   ]
 }
